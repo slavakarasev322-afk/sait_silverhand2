@@ -12,5 +12,5 @@
   "alt-require": true,
   "attr-no-duplication": true,
   "space-tab-mixed-disabled": "space",
-  "id-class-value": "underline"
+  "id-class-value": false
 }
