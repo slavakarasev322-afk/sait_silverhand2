@@ -1,0 +1,9 @@
+{
+  "name": "samurai-archive",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Фан-сайт о Джонни Сильверхенде из Cyberpunk 2077",
+  "scripts": {
+    "check": "node scripts/validate-project.mjs"
+  }
+}
