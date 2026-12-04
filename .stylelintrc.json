@@ -4,6 +4,7 @@
     "color-function-notation": null,
     "alpha-value-notation": null,
     "declaration-block-no-redundant-longhand-properties": null,
+    "declaration-block-single-line-max-declarations": null,
     "selector-class-pattern": null,
     "custom-property-pattern": null,
     "keyframes-name-pattern": null,

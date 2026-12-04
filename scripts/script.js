@@ -169,7 +169,7 @@ document.addEventListener("DOMContentLoaded", () => {
       status.className = "form-status success";
       form.reset();
       fields.forEach((field) => field.classList.remove("invalid"));
-    } catch (error) {
+    } catch {
       status.textContent = "ОШИБКА ПЕРЕДАЧИ // ПРОВЕРЬТЕ СОЕДИНЕНИЕ";
       status.className = "form-status error";
     } finally {
