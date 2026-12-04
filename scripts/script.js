@@ -97,8 +97,26 @@ document.addEventListener("DOMContentLoaded", () => {
       closeMenu();
       closePhoto();
     }
-    if (!lightbox?.hidden && event.key === "ArrowRight") changePhoto(1);
-    if (!lightbox?.hidden && event.key === "ArrowLeft") changePhoto(-1);
+
+    if (lightbox && !lightbox.hidden) {
+      if (event.key === "ArrowRight") changePhoto(1);
+      if (event.key === "ArrowLeft") changePhoto(-1);
+
+      // Удерживаем клавиатурный фокус внутри модального окна.
+      if (event.key === "Tab") {
+        const focusable = [...lightbox.querySelectorAll('button:not([disabled])')];
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last?.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first?.focus();
+        }
+      }
+    }
   });
 
   // Валидация и отправка формы Formspree
