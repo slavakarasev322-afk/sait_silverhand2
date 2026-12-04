@@ -1,0 +1,51 @@
+/* Адаптивность: планшеты и мобильные устройства */
+@media (max-width: 1024px) {
+  :root { --header-height: 70px; }
+  .header { padding-inline: 28px; }
+  .desktop-nav { gap: 14px; }
+  .desktop-nav a { font-size: .59rem; }
+  .hero { gap: 20px; }
+  .hero-portrait { min-height: 420px; }
+  .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 768px) {
+  .wrap { width: min(100% - 40px, var(--content-width)); }
+  .header { padding-inline: 20px; }
+  .desktop-nav { display: none; }
+  .menu-toggle { display: block; }
+  .hero { min-height: auto; grid-template-columns: 1fr; padding-block: 58px 70px; }
+  .hero-copy { order: 1; }
+  .hero-portrait { order: 2; min-height: 340px; max-height: 440px; }
+  .hero-portrait img { max-height: 430px; }
+  .hero-index { bottom: 20px; }
+  .bio-grid { grid-template-columns: 1fr; }
+  .bio-grid > img { height: 300px; }
+  .lore-grid { grid-template-columns: 1fr; }
+  .cards { grid-template-columns: 1fr; }
+  .contact { grid-template-columns: 1fr; gap: 24px; padding: 22px; }
+  .section { padding-block: 64px; }
+}
+@media (max-width: 520px) {
+  .wrap { width: calc(100% - 32px); }
+  .header { height: 64px; padding-inline: 16px; }
+  .brand { font-size: .9rem; }
+  .hero h1 { font-size: clamp(2.25rem, 12vw, 3.5rem); }
+  .hero-portrait { min-height: 290px; }
+  .portrait-stamp { right: 2px; font-size: .52rem; }
+  .portrait-label { font-size: .52rem; }
+  .section h2 { font-size: clamp(1.55rem, 8vw, 2.3rem); }
+  .lead { font-size: .94rem; }
+  .gallery { grid-template-columns: 1fr 1fr; gap: 9px; }
+  .photo img { height: 190px; }
+  .photo span { padding: 9px 7px; font-size: .52rem; }
+  .fields { grid-template-columns: 1fr; }
+  .form-bottom { align-items: stretch; flex-direction: column; }
+  .form-bottom .btn { justify-content: center; }
+  .timeline { padding: 18px; }
+  .timeline-row { grid-template-columns: 62px 1fr; gap: 10px; font-size: .88rem; }
+  .footer { flex-wrap: wrap; }
+  .footer p { order: 3; width: 100%; }
+  .lightbox { grid-template-columns: 42px minmax(0, 1fr) 42px; padding: 10px; }
+  .lb-prev, .lb-next { width: 36px; height: 42px; font-size: 1.2rem; }
+  .lb-close { width: 38px; height: 38px; }
+}
