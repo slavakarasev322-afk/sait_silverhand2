@@ -4,6 +4,19 @@
   "private": true,
   "description": "Фан-сайт о Джонни Сильверхенде из Cyberpunk 2077",
   "scripts": {
-    "check": "node scripts/validate-project.mjs"
+    "check": "node scripts/validate-project.mjs",
+    "lint:html": "htmlhint index.html",
+    "lint:css": "stylelint \"styles/**/*.css\"",
+    "lint:js": "eslint scripts/**/*.js",
+    "lint": "npm run lint:html && npm run lint:css && npm run lint:js",
+    "check:all": "npm run check && npm run lint"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "htmlhint": "^1.8.0",
+    "stylelint": "^16.25.0",
+    "stylelint-config-standard": "^39.0.0"
   }
 }
